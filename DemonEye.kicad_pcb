@@ -4048,15 +4048,15 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD_USER_3DMODEL_DIR}/Connector_Molex_PicoBlade_53261-0671_1x06_P1.25mm_Horizontal.step"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex.3dshapes/Molex_PicoBlade_53261-0671_1x06-1MP_P1.25mm_Horizontal.step"
 			(offset
-				(xyz 0 -3.1 0)
+				(xyz 0 0.5 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 0)
 			)
 		)
 	)

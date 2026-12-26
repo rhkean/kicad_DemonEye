@@ -78,7 +78,7 @@
 	)
 	(fp_poly
 		(pts
-			(xy -0.8 -1.209808) (xy -1.1 -1.209808) (xy -0.95 -0.95)
+			(xy -1.15 -1.309808) (xy -1.362132 -1.097676) (xy -1.072354 -1.02003)
 		)
 		(stroke
 			(width 0)
@@ -259,15 +259,15 @@
 		(uuid "152d3879-1155-4baa-86d2-141edc801b59")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMODEL_DIR}/BCR421UFDQ-7.stp"
-		(offset
-			(xyz 0 0 0)
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-6-1EP_2x2mm_P0.65mm_EP1x1.6mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
 		)
-		(scale
-			(xyz 1 1 1)
-		)
-		(rotate
-			(xyz -0 -0 90)
-		)
-	)
 )
